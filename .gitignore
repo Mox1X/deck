@@ -1,0 +1,7 @@
+/target/
+/AGENTS.md
+/AUDIT.md
+/audit-results/
+/verification/
+__pycache__/
+*.pyc
